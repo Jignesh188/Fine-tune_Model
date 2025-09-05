@@ -1,0 +1,29 @@
+# Core dependencies
+transformers
+torch
+fastapi
+uvicorn[standard]
+
+# Required for LLaMA tokenizer support
+protobuf
+sentencepiece
+tiktoken
+
+# Essential dependencies
+pydantic
+numpy
+accelerate
+peft
+
+# Optional but recommended
+scipy
+bitsandbytes
+
+# For Jinja2 templates
+jinja2
+
+# For production deployment
+gunicorn
+
+peft
+python-multipart
